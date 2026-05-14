@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* Minimal fallback styles for the template (works with or without Tailwind) */
+.app-root {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+.container {
+	max-width: 960px;
+	margin: 24px auto;
+	padding: 0 16px;
+}
+.app-header {
+	background: linear-gradient(90deg,#0ea5e9, #06b6d4);
+	color: white;
+	padding: 18px 0;
+}
+.header-inner { display:flex; flex-direction:column; gap:4px }
+.brand { margin:0; font-size:1.25rem }
+.tag { margin:0; font-size:0.9rem; opacity:0.9 }
+.searchbar { display:flex; gap:8px; margin:18px 0 }
+.search-input { flex:1; padding:8px 12px; border-radius:6px; border:1px solid #ddd }
+.btn { padding:8px 12px; border-radius:6px; background:#0ea5e9; color:white; border:none }
+.content { display:flex; gap:16px }
+.left { flex:1 }
+.right { width:320px }
+.weather-card { background:#fff; border-radius:8px; padding:16px; box-shadow:0 1px 4px rgba(0,0,0,0.06) }
+.weather-main { display:flex; align-items:baseline; gap:12px }
+.city { font-weight:600; font-size:1.25rem }
+.temp { font-size:2rem; font-weight:700 }
+.weather-sub { display:flex; align-items:center; gap:12px; margin-top:8px }
+.icon { width:48px; height:48px }
+.forecast-list { display:flex; flex-direction:column; gap:8px }
+.forecast-item { display:flex; justify-content:space-between; padding:8px; border-radius:6px; background:linear-gradient(180deg,#f8fafc,#fff) }
+.forecast-empty { color:#666; padding:12px }
+.app-footer { margin-top:auto; padding:12px 0; background:#f8fafc; text-align:center }
